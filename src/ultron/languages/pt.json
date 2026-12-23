@@ -1,0 +1,14 @@
+{
+  "code": "pt",
+  "name": "Português (Brasil)",
+  "script": "",
+  "tts_voice": "pt-BR-FranciscaNeural",
+  "yes": "sim|isso|claro|confirm[oa]|confirmado|pode (sim|fazer|mandar|ir|apagar)|manda( ver)?|faz( isso)?|vai( l[áa])?|beleza|ok",
+  "yes_and": "sim|isso|claro|pode|beleza|ok",
+  "no": "n[ãa]o|nada disso|cancela(r)?|pare|deixa( pra l[áa])?|esquece",
+  "remember": "lembr[ae] (que|disso|de que)|n[ãa]o esque[çc]a|anota( a[íi])?|guarda (isso|que)|salva (isso|que)",
+  "forget": "esque[çc]a|apaga|remove|deleta",
+  "remind": "me lembr[ae]|lembrete|alarme|me acorda|me avisa|me notifica",
+  "latin_words": [],
+  "checked_by": "Bruno Furlanetto (nativo pt-BR)"
+}
