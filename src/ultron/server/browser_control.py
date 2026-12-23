@@ -121,7 +121,12 @@ NAMES = {t["function"]["name"] for t in TOOLS}
 
 _RISKY_CLICK = re.compile(
     r"\b(buy|pay|purchase|order|checkout|place order|book|donate|subscribe|send|post|publish|submit|"
-    r"delete|remove|transfer|confirm|accept|agree|sign out|log ?out|unsubscribe|withdraw|deposit)\b",
+    r"delete|remove|transfer|confirm|accept|agree|sign out|log ?out|unsubscribe|withdraw|deposit|"
+    # pt-BR labels (Valeria ADR-013)
+    r"comprar|compre|pagar|pague|pedido|finalizar compra|fechar pedido|reservar|reserve|doar|doe|assinar|assine|"
+    r"enviar|envie|publicar|publique|postar|poste|submeter|excluir|exclua|apagar|apague|remover|remova|"
+    r"transferir|transfira|confirmar|confirme|aceitar|aceite|concordar|sair|desconectar|encerrar sess[ãa]o|"
+    r"cancelar assinatura|sacar|saque|depositar|deposite)\b",
     re.I,
 )
 _KEYS = {

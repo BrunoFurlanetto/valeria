@@ -117,8 +117,13 @@ NAMES = {t["function"]["name"] for t in TOOLS}
 
 _RISKY = re.compile(
     r"\b(delete|remove|erase|format|uninstall|install|send|post|publish|submit|buy|pay|purchase|order|"
-    r"transfer|empty recycle|reset|sign out|log ?out|shut ?down|restart|turn off|allow|grant|accept|agree)\b"
-    r"|^close( tab| window)?$",  # the browser's own Close shuts every tab
+    r"transfer|empty recycle|reset|sign out|log ?out|shut ?down|restart|turn off|allow|grant|accept|agree|"
+    # pt-BR labels (Valeria ADR-013)
+    r"excluir|exclua|apagar|apague|remover|remova|deletar|formatar|formate|desinstalar|desinstale|instalar|instale|"
+    r"enviar|envie|publicar|publique|postar|poste|submeter|comprar|compre|pagar|pague|pedido|encomendar|"
+    r"transferir|transfira|esvazia(r|e)( a)? lixeira|redefinir|redefina|restaurar padr[õo]es|"
+    r"sair|desconectar|encerrar sess[ãa]o|desligar|reiniciar|permitir|conceder|aceitar|concordar)\b"
+    r"|^(close|fechar)( tab| window| aba| janela)?$",  # the browser's own Close shuts every tab
     re.I,
 )
 _TEXT_BOXES = {"Edit", "Document", "ComboBox"}
@@ -138,7 +143,11 @@ _RISKY_KEYS = {
 _SUBMIT_KEYS = {"enter", "return", "ctrl+enter", "ctrl+return"}
 _OUTBOUND = re.compile(
     r"\b(send|post|publish|submit|reply|tweet|comment|share|buy|pay|purchase|"
-    r"place order|checkout|check out|transfer)\b",
+    r"place order|checkout|check out|transfer|"
+    # pt-BR labels (Valeria ADR-013)
+    r"enviar|envie|publicar|publique|postar|poste|submeter|responder|responda|tuitar|comentar|comente|"
+    r"compartilhar|compartilhe|comprar|compre|pagar|pague|fazer pedido|finalizar compra|fechar pedido|"
+    r"transferir|transfira)\b",
     re.I,
 )
 _SEARCH_BOX = re.compile(r"search|address|find|filter|url|go to", re.I)
