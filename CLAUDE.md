@@ -72,6 +72,12 @@ Windows: se o caminho do repo tiver caracteres não-ASCII (ex.: `Área de Trabal
 
 **Regra: nenhum agente altera arquivo upstream sem task que autorize explicitamente.** Customizações entram por arquivos novos ou por config local fora do repo. Fases 2/3 devem preferir patches mínimos e isolados (cada arquivo upstream alterado gera conflito nos próximos merges).
 
+**Exceção (ADR-013): arquivos upstream com patch local.** Os trechos abaixo foram alterados para incluir rótulos pt-BR e são marcados com `# pt-BR labels (Valeria ADR-013)`:
+- `src/ultron/server/desktop_control.py` — `_RISKY` e `_OUTBOUND`
+- `src/ultron/server/browser_control.py` — `_RISKY_CLICK`
+
+Quem fizer sync/merge com o upstream: em conflito nesses trechos, **manter os termos pt-BR** (integrando quaisquer termos novos do upstream, sem remover os locais).
+
 ---
 
 ## 5. Config local pt-BR (camada 1 — fora do repo)
